@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.anypayx.com"><img src="https://img.shields.io/badge/Anypay-Bitcoin%20%26%20Stablecoin%20Payments-00AB55?style=for-the-badge&labelColor=161C24" alt="Anypay" /></a>
-  <a href="https://www.npmjs.com/package/@anypay/simple-wallet"><img src="https://img.shields.io/npm/v/@anypay/simple-wallet?style=for-the-badge&logo=npm&logoColor=white&labelColor=161C24&color=00AB55" alt="npm version" /></a>
-  <a href="https://www.npmjs.com/package/@anypay/simple-wallet"><img src="https://img.shields.io/npm/dt/@anypay/simple-wallet?style=for-the-badge&logo=npm&logoColor=white&labelColor=161C24&color=00AB55" alt="npm downloads" /></a>
-  <img src="https://img.shields.io/badge/License-ISC-00AB55?style=for-the-badge&labelColor=161C24" alt="ISC License" />
+  <a href="https://www.anypayx.com"><img src="https://img.shields.io/badge/Anypay-Bitcoin%20%26%20Stablecoin%20Payments-0077C0?style=for-the-badge&labelColor=161616" alt="Anypay" /></a>
+  <a href="https://www.npmjs.com/package/@anypay/simple-wallet"><img src="https://img.shields.io/npm/v/@anypay/simple-wallet?style=for-the-badge&logo=npm&logoColor=white&labelColor=161616&color=0077C0" alt="npm version" /></a>
+  <a href="https://www.npmjs.com/package/@anypay/simple-wallet"><img src="https://img.shields.io/npm/dt/@anypay/simple-wallet?style=for-the-badge&logo=npm&logoColor=white&labelColor=161616&color=0077C0" alt="npm downloads" /></a>
+  <img src="https://img.shields.io/badge/License-ISC-0077C0?style=for-the-badge&labelColor=161616" alt="ISC License" />
 </p>
 
 <p align="center">
@@ -208,6 +208,6 @@ Simple Wallet is especially useful alongside **WalletBot** for automated invoice
 ---
 
 <p align="center">
-  <a href="https://www.anypayx.com"><img src="https://raw.githubusercontent.com/anypay/anypayx.com/master/public/logo/logo_single.svg" alt="Anypay" width="56" /></a><br/>
+  <a href="https://www.anypayx.com"><img src="docs/assets/logo.svg" alt="Anypay" width="56" /></a><br/>
   <sub>Bitcoin & Stablecoin Payments For Business · <a href="https://www.anypayx.com">anypayx.com</a> · <a href="https://x.com/xanypay">@xanypay</a></sub>
 </p>
