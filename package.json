@@ -32,7 +32,7 @@
     "@anypay/bitcore-lib-cash": "^10.0.20",
     "@dashevo/dashcore-lib": "^0.19.30",
     "anypay": "^0.7.0",
-    "axios": "^0.26.0",
+    "axios": "^0.34.0",
     "bignumber.js": "^9.0.2",
     "bip39": "^3.0.4",
     "bsv": "^1.5.6",
